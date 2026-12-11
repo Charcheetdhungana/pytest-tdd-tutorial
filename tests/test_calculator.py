@@ -42,3 +42,11 @@ class TestCalculator:
         """Test that dividing by zero raises an exception."""
         with pytest.raises(ValueError, match="Cannot divide by zero"):
             calculator.divide(10, 0)
+
+    def test_multiply_by_zero(self, calculator):
+        # Arrange
+        a, b = 7, 0
+        # Act
+        result = calculator.multiply(a, b)
+        # Assert
+        assert result == 0
