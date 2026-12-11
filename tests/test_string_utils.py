@@ -54,3 +54,5 @@ class TestStringUtils:
         """Test word counting with multiple consecutive spaces."""
         assert string_utils.count_words("hello    world") == 2
         assert string_utils.count_words("   ") == 0
+    def test_count_character_counts_spaces(self, string_utils):
+        assert string_utils.count_character('a b c', ' ') == 2
